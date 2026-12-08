@@ -1,0 +1,16 @@
+# Configuración para Render (Blueprint). Las claves se escriben en el panel de Render, no aquí.
+services:
+  - type: web
+    name: letra-en-tu-estado
+    runtime: docker
+    plan: starter
+    healthCheckPath: /
+    envVars:
+      - key: GROQ_API_KEY
+        sync: false
+      - key: GEMINI_API_KEY
+        sync: false
+      - key: JAMENDO_CLIENT_ID
+        sync: false
+      - key: ANTHROPIC_API_KEY
+        sync: false
